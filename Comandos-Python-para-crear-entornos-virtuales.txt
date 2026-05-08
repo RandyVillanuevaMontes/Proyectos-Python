@@ -1,0 +1,9 @@
+Comandos Python para crear entornos virtuales.
+
+Crear Entornos Virtuales
+python -m venv .env
+
+.env\scripts\activate
+
+eliminar mi carpeta.
+rm -r .venv
